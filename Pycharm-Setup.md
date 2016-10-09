@@ -1,0 +1,16 @@
+#Introduction
+[Pycharm](https://www.jetbrains.com/pycharm/) is very much like Python itself: quick to develop on, full-featured, and resource heavy. Pycharm is a true IDE: a console and debugger are all built-in. I especially like the PEP8 checks.
+
+#Getting Started
+Though Pycharm is multi-platform, I only use it on Linux.
+
+Unless you are willing to pay for a license, you are probably going to want the [free community edition](https://www.jetbrains.com/pycharm/download/#section=linux). Download the tar.gz file wherever you like, then extract the pycharm-community-20xx.x.x folder. Therein, run the pycharm-community-20xx.x.x/bin/pycharm.sh file from within terminal.
+
+Once setup is complete, on the menu bar, go to "Tools>Create Desktop Entry..." to make it easier to open later. Do not delete the pycharm-community-20xx.x.x folder because that is where it is running from.
+
+Upgrades follow the same procedure, except that you can delete the previous pycharm-community-20xx.x.x version folder.
+
+##Python Binaries
+Installing Python will depend on your Linux distro. Most will have some version of Python either built-in or available from the package manager. Pycharm can auto-detect and use these installed versions. The [Ubuntu Setup](https://github.com/JoseALermaIII/clashcallerbot-reddit/wiki/Ubuntu_Setup) of my clashcallerbot is an example of how easy setting up Python can be.
+
+If you are unlucky, you will have to [download the source](https://www.python.org/downloads/source/) and compile it yourself.
