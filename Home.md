@@ -21,7 +21,7 @@ The Vim setup is lightweight and available without too much effort while the Pyc
 
 While I have a couple of Linux boxes (at the moment), I am very security minded when it comes to my Linux machines, so I prefer to run a Development Virtual Machine of Linux on Windows. Excessive, yes, but taking snapshots, cloning, and reinstalling on virtual machines is easier than on physical machines.
 
-I've read that some python programs can be run on a Raspberry Pi. I would like to tinker with this concept a bit, but I am concerned that Raspberry Pis do not have enough RAM, so I will be sticking with Virtual Machines until I can get more tests done.
+I've read that some python bots can be run on a Raspberry Pi. I would like to tinker with this concept a bit, but I am concerned that Raspberry Pis do not have enough RAM, so I will be sticking with Virtual Machines until I can get more tests done.
 
 # Disclaimer
 Though covered by the MIT License, I reiterate: executable programs written from code on the Internet can end up doing bad things.
