@@ -12,11 +12,11 @@ You're back? Alright, let's continue.
 There are many ways to install and use Python depending on platform and IDE (if any). This wiki will cover the methods I frequently use.
 
 ## Windows
-For Windows, I have two main IDEs: [[Atom|Atom-Setup]] and [[Pycharm|Pycharm]].  
+For Windows, I have two main IDEs: [[Atom|Atom-Setup]] and [[Pycharm|Pycharm-Setup]].  
 The Atom setup is lightweight and portable while the Pycharm setup is extensible and full featured.
 
 ## Linux
-For Linux, I have two main IDEs: [[Vim|vim]] and [[Pycharm|Pycharm]].
+For Linux, I have two main IDEs: [[Vim|Vim-Setup]] and [[Pycharm|Pycharm-Setup]].
 The Vim setup is lightweight and available without too much effort while the Pycharm setup is extensible and full featured.
 
 While I have a couple of Linux boxes (at the moment), I am very security minded when it comes to my Linux machines, so I prefer to run a Development Virtual Machine of Linux on Windows. Excessive, yes, but taking snapshots, cloning, and reinstalling on virtual machines is easier than on physical machines.
