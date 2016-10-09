@@ -18,7 +18,7 @@ The Atom setup is lightweight and portable while the Pycharm setup is extensible
 I have Pycharm on a Windows 10 Technical Preview Virtual Machine, but I haven't used it yet.
 
 ## Linux
-For Linux, I have two main IDEs: [Vim](https://github.com/JoseALermaIII/Cpp-tutorials/wiki/Vim) and [[Pycharm|Pycharm-Setup]].
+For Linux, I have two main IDEs: [Vim](../../../Cpp-tutorials/wiki/Vim-Setup) and [[Pycharm|Pycharm-Setup]].
 The Vim setup is lightweight and available without too much effort while the Pycharm setup is extensible and full-featured.
 
 While I have a couple of Linux boxes (at the moment), I am very security minded when it comes to my Linux machines, so I prefer to run a Development Virtual Machine of Linux on Windows. Excessive, yes, but taking snapshots, cloning, and reinstalling on virtual machines is easier than on physical machines.
