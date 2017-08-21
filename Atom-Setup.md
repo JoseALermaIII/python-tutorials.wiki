@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 From the [Atom.io page](https://atom.io/):
 >Atom is a text editor that's modern, approachable, yet hackable to the core—a tool you can customize to do anything but also use productively without ever touching a config file.
 
@@ -6,7 +6,7 @@ Personally, I **have** had to edit a config file to setup a proxy, so YMMV.
 
 Atom is also surprisingly full-featured (e.g. plugins, themes, file system browsing) given that it can be installed in a portable configuration and is multi-platform.
 
-#Getting Started
+# Getting Started
 While Atom is multi-platform, I only use it on Windows.
 
 As aforementioned, I tend to use the [zipped Atom files](https://github.com/atom/atom/releases) along with the [PortableApps.com Platform](http://portableapps.com/download) to create a portable base environment. Next, I extract the zipped Atom files into `X:\PortableApps\Atom\`. 
