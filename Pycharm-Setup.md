@@ -17,7 +17,7 @@ Installing Python will depend on your Linux distro. Most will have some version 
 If you are unlucky, you will have to [download the source](https://www.python.org/downloads/source/) and compile it yourself.
 
 ## Windows
-Windows installation is very straight forward:
+Windows installation is very straightforward:
 
 - Install Python with the [executable installer](https://www.python.org/downloads/windows/)
 - Install Pycharm using the Community Edition [executable installer](https://www.jetbrains.com/pycharm/download/#section=windows)
